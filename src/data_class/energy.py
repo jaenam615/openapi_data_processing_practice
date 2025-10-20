@@ -1,10 +1,10 @@
 from pydantic import BaseModel
 
 class EnergyData(BaseModel):
-    electricity: str
-    gas: str
-    water: str
-    heat: str
+    electricity: float
+    gas: float
+    water: float
+    heat: float
     year: int
     season: str
 

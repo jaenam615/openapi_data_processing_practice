@@ -5,10 +5,10 @@ class Transformer:
         season = self._get_season(month=month)
 
         return EnergyData(
-            electricity = row.get("EUS"),
-            gas= row.get("GUS"),
-            water=row.get("WUS"),
-            heat=row.get("HUS"),
+            electricity = float(row.get("EUS")),
+            gas= float(row.get("GUS")),
+            water=float(row.get("WUS")),
+            heat=float(row.get("HUS")),
             year=year,
             season=season
         )
